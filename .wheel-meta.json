@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1124,
+  "structure": "umbrella",
+  "slug": "electriciansouthbrisbane-101",
+  "project": "electrical-repairs-south-brisbane-faq-50894e524983a25e90be09295",
+  "parent_t1_ref": "electriciansouthbrisbane-150",
+  "node_role": "feeder",
+  "money_target": "electriciansouthbrisbane.au",
+  "primary_kw": "electrical repairs south brisbane faq",
+  "intended_url": "https://sitesau.github.io/electriciansouthbrisbane-101/",
+  "tier": "T2",
+  "writeback_nonce": "059e315fc8f29d89",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/electrical-repairs-south-brisbane-8f11427afa8c69d84e04803380225/",
+      "anchor": "Electrical Repairs South Brisbane: Repair Briefs Explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
